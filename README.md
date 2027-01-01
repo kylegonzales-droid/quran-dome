@@ -27,3 +27,7 @@ The full notices of the publishers are in [text/SOURCES.txt](text/SOURCES.txt). 
 - There is no advertising and no payment in the app. Because of the terms of the translation it has to stay that way.
 - Your progress and your settings stay in your browser. What you write in "How was your day?" is not sent anywhere and not saved.
 - Fonts come from Google, the 3D library from cdnjs. YouTube is contacted only when you open a talk.
+
+## Licence
+
+The original software code and technical documentation are available under the [MIT License](LICENSE). The licence is for the code only, not the religious or educational content, recordings, videos, images, fonts or third-party assets, even when content is embedded in code. Those materials retain their own rights and conditions; see [source notices](text/SOURCES.txt). In particular, the Saheeh International translation is restricted to non-commercial use. The app itself remains free, and no endorsement by a reciter, scholar or institution is implied.
