@@ -73,7 +73,7 @@
 <div id="note" role="status" aria-live="polite"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
-<script>window.QD={web:true}</script>
+<script>window.QD={web:true};(navigator.standalone||matchMedia("(display-mode:standalone)").matches)&&navigator.storage?.persist?.().catch(()=>{})</script>
 <script src="js/chapters.js"></script>
 <script src="js/basics.js"></script>
 <script src="js/store.js"></script>
