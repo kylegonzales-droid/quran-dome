@@ -1,0 +1,24 @@
+{
+ "name": "Quran dome",
+ "short_name": "Quran dome",
+ "description": "Spin the tiled dome for a random chapter of the Quran and recite it. Stories of the prophets from the Quran as films, talks by Nouman Ali Khan, a sahih hadith every day.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#06485a",
+ "theme_color": "#06485a",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

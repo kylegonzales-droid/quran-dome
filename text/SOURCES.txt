@@ -1,0 +1,122 @@
+Where the texts and recordings of this page come from
+
+ARABIC TEXT (in the files from-001.json to from-076.json: several chapters in each, unchanged, split into words)
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+ENGLISH MEANING
+# --------------------------------------------------------------------
+#
+#  Quran Translation
+#  Name: Saheeh International
+#  Translator: Saheeh International
+#  Language: English
+#  ID: en.sahih
+#  Last Update: April 24, 2011
+#  Source: Tanzil.net
+#
+# --------------------------------------------------------------------
+Translations from tanzil.net are for non-commercial use; any other use needs the permission of the publisher.
+
+HADITH (today/hadith-0.json to hadith-7.json, and the duas from hadith in today/other-3.json): Arabic, English and explanation, word for word
+#---------------------------
+# Translated Prophetic Hadiths
+# Language: English
+# Source: https://hadeethenc.com/en
+# Last update: 2026-05-10 17:43:35 (v1.25.0)
+# Check for updates: https://hadeethenc.com/en/check/en/v1.25.0
+# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!
+#---------------------------
+The number of a hadith on HadeethEnc.com is in every entry ("i"). Terms of HadeethEnc.com: "Contents of the translations can be downloaded and
+republished under the following terms: No modification, addition, or deletion of the content. Clearly refer to the publisher and source
+(HadeethEnc.com). Mention the version number when republishing the translation. Notify the source (HadeethEnc.com) of any note on the translation.
+Update translations according to the latest version issued by the source. Do not include inappropriate advertisements when displaying the content."
+The Arabic wording and the Arabic grade were read from the same collection:
+#---------------------------
+# Translated Prophetic Hadiths
+# Language: العربية
+# Source: https://hadeethenc.com/ar
+# Last update: 2026-12-23 00:00:55 (v1.9.0)
+# Check for updates: https://hadeethenc.com/en/check/ar/v1.9.0
+# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!
+#---------------------------
+All 423 hadith are in Sahih al-Bukhari or Sahih Muslim, and HadeethEnc.com grades every one of them authentic.
+387 of them are in al-Bukhari, and so are 373 of the 374 hadith of the day.
+A program compared the Arabic of every one with a second copy of both collections (https://github.com/fawazahmed0/hadith-api, The Unlicense).
+The numbers come from there, where the wording fits: al-Bukhari as counted on sunnah.com, Muslim with the letters of sunnah.com.
+Nothing of that second copy is on this page, except the vowel signs that the easy spelling of a few duas needed.
+What is not from the encyclopedia: which hadith belong to which feeling and which day, the titles of the stories, where a long story is cut into
+pieces, and which sentence is written large. 13 explanations are linked and not shown, because they go into law, other faiths or medicine
+and need a teacher: 3125, 3154, 3417, 3433, 3573, 4310, 5365, 6040, 6209, 6829, 8266, 8285, 8346.
+
+STORIES FROM THE QURAN (tales/): the 25 prophets whom the Quran names, and 21 more stories
+Told in 267 steps with 917 verses. The verses are whole and unchanged: Arabic by the Tanzil Project, English by Saheeh International, as above.
+34 hadith stand beside them, all from al-Bukhari or Muslim, word for word from HadeethEnc.com (the same version and terms as above).
+4 of their explanations are only linked: 6637, 8304, 10104, 10994. The notes under the verses are those of the two translations below.
+What is ours: the choice of verses, the titles, the short lines that retell them, and the remarks. Each line was compared with its verses, with the
+notes of both translations and with the short Arabic commentary Al-Muyassar. No scholar has checked them. The order of the prophets follows
+Ibn Kathir's Stories of the Prophets. Where the Quran gives no order of events, the order is only for reading.
+
+NOTES OF THE TRANSLATORS under some verses (today/other-0.json to other-3.json, and tales/), word for word
+#---------------------------
+# Translation of the meanings of the Noble Qur'an
+# Language: English
+# Translation ID: english_saheeh
+# Source: https://quranenc.com
+# URL: https://quranenc.com/en/browse/english_saheeh
+# Last update: 2025-06-24 16:37:27 (v1.1.2-csv.1)
+# Check for updates: https://quranenc.com/check/english_saheeh/v1.1.2-csv.1
+# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!
+#---------------------------
+#---------------------------
+# Translation of the meanings of the Noble Qur'an
+# Language: English
+# Translation ID: english_rwwad
+# Source: https://quranenc.com
+# URL: https://quranenc.com/en/browse/english_rwwad
+# Last update: 2026-12-09 15:13:22 (v1.0.22-csv.1)
+# Check for updates: https://quranenc.com/check/english_rwwad/v1.0.22-csv.1
+# PLEASE DON'T REMOVE THIS IMPORTANT INFORMATION!
+#---------------------------
+Noor International Center publishes Saheeh International there, Rowwad Translation Center its own translation.
+
+RECITATION (audio/: all 114 chapters)
+Recitations of the Qur'an by Aaqib Azeez, dedicated to the public domain (CC0 1.0).
+https://commons.wikimedia.org/wiki/Category:Recitations_of_the_Qur%27an_by_Aaqib_Azeez
+Made smaller for this page (mono, 48 kbit/s) and set to an even loudness. Long chapters are cut into pieces between two verses.
+
+EASY SPELLING, MEANINGS OF SINGLE WORDS, TIMES OF VERSES AND WORDS
+Made for this page. They are a help for learning, not a scholarly translation.
+
+PICTURES (pics/)
+Drawn for this page with code, like layers of cut paper. In the films the same layers stand one behind the other and move. No photos, no other people's art. They show places, plants, light and things,
+never a person or an animal, and nothing of the unseen, such as Paradise or an angel. Sahih al-Bukhari 2225: Ibn 'Abbas told a painter to keep to trees and to what has no soul.
+
+LETTERS
+Amiri and Amiri Quran, Andika and Reem Kufi from Google Fonts, SIL Open Font License 1.1.

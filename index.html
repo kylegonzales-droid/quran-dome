@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quran dome</title>
+<meta name="description" content="Spin the tiled dome for a random chapter of the Quran and recite it. Stories of the prophets from the Quran as films, talks by Nouman Ali Khan, a sahih hadith every day.">
+<meta name="theme-color" content="#06485a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quran dome">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quran dome">
+<meta property="og:description" content="Spin the tiled dome for a random chapter of the Quran and recite it. Stories of the prophets from the Quran as films, talks by Nouman Ali Khan, a sahih hadith every day.">
+<meta property="og:url" content="https://kylegonzales-droid.github.io/quran-dome/">
+<meta property="og:image" content="https://kylegonzales-droid.github.io/quran-dome/icons/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Amiri+Quran&family=Andika:wght@400;700&family=Reem+Kufi:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-screen="dome">
+
+  <header id="top">
+    <b class="name">Quran dome</b>
+    <nav aria-label="Pages">
+      <button data-go="dome">Dome</button><button data-go="today">Today</button><button data-go="stories">Stories</button><button data-go="list">Chapters</button><button data-go="learn">Learn</button><button data-go="me">Progress</button>
+    </nav>
+  </header>
+
+  <div id="stage">
+    <canvas id="sky" aria-label="Dome with 114 tiles, one for every chapter. Drag to spin it."></canvas>
+    <div id="shade"></div>
+    <div id="where">
+      <button id="back" class="round" aria-label="Back to the dome"></button>
+      <div id="place"><b></b><span></span></div>
+    </div>
+    <div id="quick">
+      <button id="mute" class="round" aria-label="Sound effects"></button>
+      <button id="gear" class="round" aria-label="Settings"></button>
+    </div>
+    <p id="hint">Flick the dome</p>
+    <div id="stagebtns"></div>
+  </div>
+
+  <main id="sheet">
+    <section id="s-dome"><div class="pad"><h2>Quran dome</h2><p class="soft">114 tiles for 114 chapters. The dome is being tiled.</p></div></section>
+    <section id="s-read"></section>
+    <section id="s-today"></section>
+    <section id="s-talk"></section>
+    <section id="s-story"></section>
+    <section id="s-stories"></section>
+    <section id="s-tale"></section>
+    <section id="s-list"></section>
+    <section id="s-learn"></section>
+    <section id="s-me"></section>
+  </main>
+
+  <nav id="tabs" aria-label="Pages">
+    <button data-go="dome"></button><button data-go="today"></button><button data-go="stories"></button><button data-go="list"></button><button data-go="learn"></button><button data-go="me"></button>
+  </nav>
+</div>
+
+<div id="veil" hidden></div>
+<div id="card" role="dialog" aria-modal="true" aria-label="Details" hidden></div>
+<div id="note" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+<script>window.QD={web:true}</script>
+<script src="js/chapters.js"></script>
+<script src="js/basics.js"></script>
+<script src="js/store.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/dome.js"></script>
+<script src="js/reader.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/speak.js"></script>
+<script src="js/heart.js"></script>
+<script src="js/today.js"></script>
+<script src="js/tales.js"></script>
+<script src="js/theatre.js"></script>
+<script src="js/film.js"></script>
+<script src="js/talkslist.js"></script>
+<script src="js/talks.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
